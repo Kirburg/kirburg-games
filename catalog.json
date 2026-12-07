@@ -1,0 +1,81 @@
+{
+  "featuredSlug": "project-iron",
+  "games": [
+    {
+      "id": "project-iron",
+      "slug": "project-iron",
+      "title": "Project Iron",
+      "genre": "Средневековый ближний бой",
+      "status": "development",
+      "demo": false,
+      "summary": "Средневековый боевой прототип с направленными ударами и физическими реакциями.",
+      "description": "",
+      "cover": "project-iron-emblem.png",
+      "coverLayout": "emblem",
+      "screenshots": [],
+      "requirements": [
+        {
+          "label": "Платформа",
+          "value": "Windows (64-разрядная версия)"
+        }
+      ],
+      "releasePages": [
+        {
+          "provider": "github",
+          "url": "https://github.com/Kirburg/Test/releases"
+        },
+        {
+          "provider": "google-drive",
+          "url": "https://drive.google.com/drive/folders/1P5GqaEGyAxeAtH43uWr5SiFWSTE3Au_X?usp=drive_link"
+        }
+      ],
+      "releases": [
+        {
+          "version": "0.0.2",
+          "publishedAt": "2026-10-30",
+          "sizeBytes": 1398720764,
+          "changes": [
+            "Добавлены главное меню, пауза и настройки игры.",
+            "Добавлены подбор оружия и смена атакующей руки.",
+            "Добавлены расчленение и перевязки."
+          ],
+          "latest": true,
+          "downloadable": true,
+          "sources": [
+            {
+              "provider": "github",
+              "pageUrl": "https://github.com/Kirburg/Test/releases/tag/v0.0.2",
+              "url": "https://github.com/Kirburg/Test/releases/download/v0.0.2/ProjectIron_0.0.2_Windows_20261029.zip"
+            },
+            {
+              "provider": "google-drive",
+              "url": "https://drive.google.com/file/d/1eFk57FXjF-so7aYQDBM3GkNN4MWrDZ43/view?usp=drive_link"
+            }
+          ]
+        },
+        {
+          "version": "0.0.1",
+          "publishedAt": "2026-09-29",
+          "sizeBytes": 1532345979,
+          "changes": [
+            "Первый игровой прототип с боем на мечах и щитах.",
+            "Добавлены физические реакции, противник и тестовая арена."
+          ],
+          "latest": false,
+          "downloadable": true,
+          "sources": [
+            {
+              "provider": "github",
+              "pageUrl": "https://github.com/Kirburg/Test/releases/tag/v0.0.1",
+              "url": "https://github.com/Kirburg/Test/releases/download/v0.0.1/ProjectIron_0.0.1_Development_Win64_RagdollFix.zip"
+            },
+            {
+              "provider": "google-drive",
+              "url": "https://drive.google.com/file/d/1igAL_MNRF7M5sF7vDGgzEw49fGmr0r5o/view?usp=drive_link"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
